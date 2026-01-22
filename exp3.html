@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #000;
+}
+
+
+body.dark {
+    background: #020617;
+    color: #fff;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+main {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+}
+
+
+aside {
+    width: 200px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #e2e8f0;
+}
+
+
+body.dark aside {
+    background: #0f172a;
+}
+
+section {
+    display: flex;
+    gap: 15px;
+}
+
+article {
+    width: 160px;
+    height: 100px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e2e8f0;
+}
+
+
+body.dark article {
+    background: #0f172a;
+}
+</style>
+</head>
+
+<body class="dark">
+
+<header>
+    <h2>Admin Dashboard</h2>
+    <button onclick="toggleTheme()">Theme</button>
+</header>
+
+<main>
+    <aside>Navigation</aside>
+
+    <section>
+        <article>Analytics</article>
+        <article>Users</article>
+        <article>Settings</article>
+    </section>
+</main>
+
+<script>
+function toggleTheme() {
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>

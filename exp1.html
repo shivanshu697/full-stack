@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form(2026)</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+
+        form {
+            width: 300px;
+            margin: 5px auto;
+            padding: 20px;
+            background: greenyellow;
+            border-radius: 12px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 9px ;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius:15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: rgb(78, 160, 78);
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <form>
+        <h2>Student Registration(2026)</h2>
+
+        <input type="text" placeholder="Enter Name" required pattern="[A-Za-z ]+">
+        <input type="email" placeholder="Enter email" required>
+        <input type="number" placeholder="Enter age" required min="18" max="50">
+       
+
+        <button type="submit">register</button>
+    </form>
+</body>
+
+</html>
